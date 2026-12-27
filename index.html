@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — CAPIA</title>
+  <style>
+    :root {
+      --bg-top: #22252C;
+      --bg-bot: #141519;
+      --card: #1B1D23;
+      --border: #2C303A;
+      --text: #F2F4F8;
+      --muted: #A4ACBD;
+      --orange: #FF7A28;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 32px 18px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 56px rgba(0,0,0,0.45);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      font-size: 14px;
+      color: var(--orange);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.2; }
+    .updated { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+    h2 { margin: 28px 0 10px; font-size: 18px; color: #FFFFFF; }
+    p, li { color: #DCE1EB; font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--orange); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .callout {
+      margin-top: 24px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: rgba(255, 122, 40, 0.08);
+      border: 1px solid rgba(255, 122, 40, 0.35);
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">CAPIA · Nuvem CAPIA</div>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 27 de dezembro de 2026</p>
+
+    <p>O <strong>CAPIA</strong> (aplicativo Android e cliente Windows Desktop) permite capturar replays de jogos no PC, sincronizá-los com segurança pela <strong>Nuvem CAPIA</strong>, reproduzir, editar (cortar/enquadrar) e compartilhar seus clipes.</p>
+
+    <h2>1. Dados que coletamos</h2>
+    <ul>
+      <li><strong>Dados de conta:</strong> e-mail ou identificador de usuário e credencial de autenticação (armazenada com hash no servidor) para permitir acesso privado à sua biblioteca.</li>
+      <li><strong>Vídeos e metadados de replays:</strong> clipes enviados por você a partir do seu PC para a Nuvem CAPIA, incluindo título do jogo, duração, tamanho e data de envio.</li>
+      <li><strong>Dados técnicos mínimos:</strong> informações básicas de requisição necessárias para manter o serviço seguro, autenticado e sincronizado.</li>
+    </ul>
+
+    <h2>2. Como usamos os dados</h2>
+    <ul>
+      <li>Autenticar sua conta e exibir apenas os seus próprios replays.</li>
+      <li>Sincronizar e baixar seus clipes em segundo plano no celular para reprodução e edição sem novo download.</li>
+      <li>Permitir exportação e compartilhamento diretamente por você para aplicativos escolhidos no aparelho.</li>
+    </ul>
+
+    <h2>3. Armazenamento e segurança</h2>
+    <ul>
+      <li>Toda comunicação entre o aplicativo, o PC e a Nuvem CAPIA ocorre via <strong>HTTPS (criptografia em trânsito)</strong>.</li>
+      <li>O aplicativo Android utiliza <code>allowBackup="false"</code> para evitar cópia automática indevida de dados locais.</li>
+      <li>Os replays ficam limitados à cota da sua conta (até 15 replays na Nuvem CAPIA; ao atingir o limite, o mais antigo é removido da nuvem, mantendo o original no seu PC).</li>
+    </ul>
+
+    <h2>4. Compartilhamento com terceiros</h2>
+    <p>O CAPIA <strong>não vende</strong> dados pessoais, <strong>não exibe anúncios</strong> e <strong>não utiliza rastreadores de publicidade</strong>. Seus vídeos só são compartilhados quando você escolhe enviá-los por meio de outro aplicativo no seu dispositivo.</p>
+
+    <h2>5. Permissões do Android</h2>
+    <ul>
+      <li><strong>Internet e estado da rede:</strong> conectar à sua conta e sincronizar replays pela Nuvem CAPIA.</li>
+      <li><strong>Serviço em primeiro plano (dataSync) e notificações:</strong> concluir downloads de replays em segundo plano com progresso visível e permitir retomar após reinicialização do aparelho.</li>
+    </ul>
+
+    <h2>6. Exclusão de conta e dados</h2>
+    <p>Você pode excluir replays individualmente dentro do próprio aplicativo a qualquer momento. Para solicitar a exclusão completa da sua conta e de todos os dados associados na Nuvem CAPIA, acesse a página dedicada: <a href="exclusao-de-conta.html">Exclusão de conta e dados</a>.</p>
+
+    <div class="callout">
+      <strong>Contato de privacidade e suporte:</strong><br />
+      E-mail: <a href="mailto:capiareplay@gmail.com">capiareplay@gmail.com</a>
+    </div>
+
+    <footer>
+      CAPIA · Desenvolvido por ohlif. Esta política se aplica ao aplicativo Android (<code>br.com.capia.mobile</code>) e aos serviços da Nuvem CAPIA.
+    </footer>
+  </main>
+</body>
+</html>
